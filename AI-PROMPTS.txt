@@ -1,0 +1,44 @@
+THE ANTI-DASHBOARD | Prompts for your own AI
+
+These are optional. Copy one prompt at a time. Attach the named files from
+the build kit. Use placeholder names for your rooms and devices. Do not
+share Wi-Fi passwords, access tokens, public tunnel URLs, location data,
+or a live Home Assistant backup. Ask the AI for steps and review them
+before applying anything.
+
+1. CHECK THE PRINT
+I'm building The Anti-Dashboard. Read the build guide and PRINTING.txt.
+Help me import the 3MFs or STLs at 100% scale in my slicer. Use one set,
+not both. The print orientation is already baked in. Tell me which face
+should touch the bed on each part and what to inspect in layer preview.
+Separate confirmed details from suggestions. Ask for a slicer screenshot
+if you need one. Do not start a print.
+
+2. VERIFY THE LED PANEL
+Help me set up a WLED controller for an 8×8 addressable RGB panel.
+Ask for the controller model, LED type, and my power supply rating
+before suggesting wiring or a data pin. Never guess the pin. Explain
+how to test the four corners at low brightness and then isolate the
+four LEDs in the upper-left 2×2 tile. Ask for what actually lights up
+before giving me a mapping for all 16 tiles.
+
+3. MAKE THE FIRST TILE WORK IN HOME ASSISTANT
+Read the setup guide and examples/door-tile.yaml. Give me a minimal
+automation for a test contact sensor and one WLED tile. Open should be
+solid red and closed should be off. Tell me which placeholders to
+replace locally. Include a safe test and rollback. Do not operate the
+door or change any other light or automation.
+
+4. PLAN THE OTHER TILES
+Read my 4×4 tile labels and help me decide which devices deserve a tile.
+Normal should usually be dark. Define what lights each tile, what clears
+it, and what should happen when its source temporarily goes offline.
+Suggest one gentle animation only where motion tells me something.
+Use generic labels and don't require my full Home Assistant config.
+
+5. TROUBLESHOOT ONE PROBLEM AT A TIME
+I'm seeing [what happened]. I expected [what should happen]. I've already
+tried [steps]. Use the build guide and tile map to suggest one reversible
+test at a time. Tell me what each possible result would rule out. Check
+segment bounds and physical matrix orientation before suggesting changes
+to existing automations. Do not reset anything unless I explicitly ask.
