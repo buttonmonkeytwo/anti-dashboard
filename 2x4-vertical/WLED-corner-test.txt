@@ -1,0 +1,10 @@
+{"on":true,"bri":40,"transition":0,"mainseg":0,"seg":[
+{"id":0,"n":"A1","start":0,"stop":4,"startY":0,"stopY":2,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":true,"on":true,"bri":255,"col":[[255,0,0],[0,0,0],[0,0,0]],"fx":0,"pal":0},
+{"id":1,"n":"A2","start":4,"stop":8,"startY":0,"stopY":2,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":false,"on":true,"bri":255,"col":[[0,255,0],[0,0,0],[0,0,0]],"fx":0,"pal":0},
+{"id":2,"n":"B1","start":0,"stop":4,"startY":2,"stopY":4,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":false,"on":false,"bri":255,"col":[[255,255,255],[0,0,0],[0,0,0]],"fx":0,"pal":0},
+{"id":3,"n":"B2","start":4,"stop":8,"startY":2,"stopY":4,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":false,"on":false,"bri":255,"col":[[255,255,255],[0,0,0],[0,0,0]],"fx":0,"pal":0},
+{"id":4,"n":"C1","start":0,"stop":4,"startY":4,"stopY":6,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":false,"on":false,"bri":255,"col":[[255,255,255],[0,0,0],[0,0,0]],"fx":0,"pal":0},
+{"id":5,"n":"C2","start":4,"stop":8,"startY":4,"stopY":6,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":false,"on":false,"bri":255,"col":[[255,255,255],[0,0,0],[0,0,0]],"fx":0,"pal":0},
+{"id":6,"n":"D1","start":0,"stop":4,"startY":6,"stopY":8,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":false,"on":true,"bri":255,"col":[[0,0,255],[0,0,0],[0,0,0]],"fx":0,"pal":0},
+{"id":7,"n":"D2","start":4,"stop":8,"startY":6,"stopY":8,"grp":1,"spc":0,"of":0,"rev":false,"mi":false,"rY":false,"mY":false,"tp":false,"frz":false,"sel":false,"on":true,"bri":255,"col":[[255,220,0],[0,0,0],[0,0,0]],"fx":0,"pal":0}
+]}
