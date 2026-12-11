@@ -7,7 +7,7 @@ or a live Home Assistant backup. Ask the AI for steps and review them
 before applying anything.
 
 1. CHECK THE PRINT
-I'm building The Anti-Dashboard. Read the build guide and PRINTING.txt.
+I'm building The Anti-Dashboard. Read SETUP.md and my chosen layout’s README.
 Help me import the 3MFs or STLs at 100% scale in my slicer. Use one set,
 not both. The print orientation is already baked in. Tell me which face
 should touch the bed on each part and what to inspect in layer preview.
@@ -19,18 +19,18 @@ Help me set up a WLED controller for an 8×8 addressable RGB panel.
 Ask for the controller model, LED type, and my power supply rating
 before suggesting wiring or a data pin. Never guess the pin. Explain
 how to test the four corners at low brightness and then isolate the
-four LEDs in the upper-left 2×2 tile. Ask for what actually lights up
-before giving me a mapping for all 16 tiles.
+LEDs in the upper-left A1 tile of my chosen layout. Use that folder’s
+WLED-preset.txt, and ask what actually lights up before suggesting changes.
 
 3. MAKE THE FIRST TILE WORK IN HOME ASSISTANT
-Read the setup guide and examples/door-tile.yaml. Give me a minimal
-automation for a test contact sensor and one WLED tile. Open should be
+Read the setup guide and give me visual editor steps
+for a test contact sensor and one WLED tile, without YAML. Open should be
 solid red and closed should be off. Tell me which placeholders to
 replace locally. Include a safe test and rollback. Do not operate the
 door or change any other light or automation.
 
 4. PLAN THE OTHER TILES
-Read my 4×4 tile labels and help me decide which devices deserve a tile.
+Read the tile labels in my chosen layout and help me decide which devices deserve a tile.
 Normal should usually be dark. Define what lights each tile, what clears
 it, and what should happen when its source temporarily goes offline.
 Suggest one gentle animation only where motion tells me something.
