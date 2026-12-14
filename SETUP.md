@@ -11,8 +11,17 @@ Print the layout's `Paper-Faceplate.pdf` on US Letter at **Actual Size / 100%**.
 - Install a WLED build with 2D matrix support. In **LED Preferences**, set the correct LED type, data GPIO and count (**64**) for the hardware actually wired. Set a conservative current limit appropriate to your power supply and wiring. The software limit is an estimate, not overcurrent protection.
 - Under **2D Configuration**, set one **8 wide × 8 high** panel. Set start corner/direction and serpentine to match your physical matrix. This is the same for all three versions.
 - Begin with a single default full-panel segment. If switching layouts on an existing device, back up your config and presets first, and remove the old extra segments in WLED before loading the new layout. Do not apply this to a device whose layout you intend to keep.
-- In **Presets**, create a new preset in an unused slot. Turn off **Use current state** (also called **Overwrite with state**), paste the entire contents of this layout's `WLED-preset.txt` into **API command**, and save. Activate the saved preset once. It defines your tile boundaries; it does not set wiring or matrix orientation.
-- The layout preset initializes all tiles dark at low master brightness. For a visual check, create a separate temporary preset from `WLED-corner-test.txt` using the same steps. Verify red top left, green top right, blue bottom left, yellow bottom right as you face the display. Reapply the layout preset to clear the test. Set **Apply preset at boot** to the layout slot, not the test slot, and verify after a reboot.
+### Load the dark boot layout
+
+1. Open your layout folder and copy the entire contents of its `WLED-preset.txt`. This **is** the dark boot preset. It saves the tile boundaries, keeps the master power on and leaves every tile off; it does not change the wiring or matrix orientation.
+2. In WLED, go to **Presets → + Preset**. Pick an unused slot, name it **Dark Boot Layout**, turn off **Use current state** (or **Overwrite with state**), then paste the file into **API command**. Save and note the slot number.
+3. Select **Dark Boot Layout** once to apply it. The LEDs should be dark. Confirm the expected tile count in **Segments**: 16 for 4×4, 4 for 2×2, or 8 for two columns × four rows.
+4. In **Config → LED & Hardware** (called **LED Preferences** on older versions), find **Power up → Apply preset at boot**. Enter your Dark Boot Layout slot number, leave **Turn LEDs on after power up/reset** enabled, and save. If the preset editor offers **Apply at boot**, checking it on the layout preset sets the same slot.
+5. Restart WLED when ready and check that the panel is dark, the tiles are still listed, and **Main** is on in Home Assistant. Turn on one tile to verify it responds, then turn that tile back off.
+
+### Optional: test the corners
+
+Save `WLED-corner-test.txt` in a **different** unused preset slot using the same import steps. Run it manually: red top left, green top right, blue bottom left, yellow bottom right. Reapply **Dark Boot Layout** to clear it. Never assign the corner test slot to **Apply preset at boot**.
 
 ## 3. Add Home Assistant
 Add the WLED device using the WLED integration. Keep the panel-wide **Main** light on; control tile entities individually. The first tile, A1, can appear under the device name instead of Segment 0. If you rename the tile entities, change the display name and leave the entity IDs alone. On a controller already in HA, confirm only the intended segment entities are present and refresh the WLED integration if necessary.
