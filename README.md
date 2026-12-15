@@ -1,5 +1,9 @@
 # The Anti-Dashboard
 
+**[Download the Anti-Dashboard build files (ZIP)](https://github.com/buttonmonkeytwo/anti-dashboard/releases/download/v1.0.0/Anti-Dashboard-Build-Files-v1.0.0.zip)**
+
+Includes all three Bambu Studio projects (P1S 0.4 mm, supports off), the original generic 3MFs and STLs, faceplates, WLED presets, and setup instructions.
+
 [Watch the Anti-Dashboard build on YouTube](https://youtu.be/-vmu0vgtPt8)
 
 A glanceable smart-home status display. Dark is normal; a light tells you what changed.
