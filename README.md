@@ -1,5 +1,7 @@
 # The Anti-Dashboard
 
+[Watch the Anti-Dashboard build on YouTube](https://youtu.be/-vmu0vgtPt8)
+
 A glanceable smart-home status display. Dark is normal; a light tells you what changed.
 
 | Layout | Pick it for | Status |
